@@ -1,0 +1,1135 @@
+{
+  "raw_feature_names": [
+    "NAME_CONTRACT_TYPE",
+    "CODE_GENDER",
+    "FLAG_OWN_CAR",
+    "FLAG_OWN_REALTY",
+    "CNT_CHILDREN",
+    "AMT_INCOME_TOTAL",
+    "AMT_CREDIT",
+    "AMT_ANNUITY",
+    "AMT_GOODS_PRICE",
+    "NAME_TYPE_SUITE",
+    "NAME_INCOME_TYPE",
+    "NAME_EDUCATION_TYPE",
+    "NAME_FAMILY_STATUS",
+    "NAME_HOUSING_TYPE",
+    "REGION_POPULATION_RELATIVE",
+    "OWN_CAR_AGE",
+    "FLAG_MOBIL",
+    "FLAG_EMP_PHONE",
+    "FLAG_WORK_PHONE",
+    "FLAG_CONT_MOBILE",
+    "FLAG_PHONE",
+    "FLAG_EMAIL",
+    "OCCUPATION_TYPE",
+    "CNT_FAM_MEMBERS",
+    "REGION_RATING_CLIENT",
+    "REGION_RATING_CLIENT_W_CITY",
+    "WEEKDAY_APPR_PROCESS_START",
+    "HOUR_APPR_PROCESS_START",
+    "REG_REGION_NOT_LIVE_REGION",
+    "REG_REGION_NOT_WORK_REGION",
+    "LIVE_REGION_NOT_WORK_REGION",
+    "REG_CITY_NOT_LIVE_CITY",
+    "REG_CITY_NOT_WORK_CITY",
+    "LIVE_CITY_NOT_WORK_CITY",
+    "ORGANIZATION_TYPE",
+    "EXT_SOURCE_1",
+    "EXT_SOURCE_2",
+    "EXT_SOURCE_3",
+    "APARTMENTS_AVG",
+    "BASEMENTAREA_AVG",
+    "YEARS_BEGINEXPLUATATION_AVG",
+    "YEARS_BUILD_AVG",
+    "COMMONAREA_AVG",
+    "ELEVATORS_AVG",
+    "ENTRANCES_AVG",
+    "FLOORSMAX_AVG",
+    "FLOORSMIN_AVG",
+    "LANDAREA_AVG",
+    "LIVINGAPARTMENTS_AVG",
+    "LIVINGAREA_AVG",
+    "NONLIVINGAPARTMENTS_AVG",
+    "NONLIVINGAREA_AVG",
+    "APARTMENTS_MODE",
+    "BASEMENTAREA_MODE",
+    "YEARS_BEGINEXPLUATATION_MODE",
+    "YEARS_BUILD_MODE",
+    "COMMONAREA_MODE",
+    "ELEVATORS_MODE",
+    "ENTRANCES_MODE",
+    "FLOORSMAX_MODE",
+    "FLOORSMIN_MODE",
+    "LANDAREA_MODE",
+    "LIVINGAPARTMENTS_MODE",
+    "LIVINGAREA_MODE",
+    "NONLIVINGAPARTMENTS_MODE",
+    "NONLIVINGAREA_MODE",
+    "APARTMENTS_MEDI",
+    "BASEMENTAREA_MEDI",
+    "YEARS_BEGINEXPLUATATION_MEDI",
+    "YEARS_BUILD_MEDI",
+    "COMMONAREA_MEDI",
+    "ELEVATORS_MEDI",
+    "ENTRANCES_MEDI",
+    "FLOORSMAX_MEDI",
+    "FLOORSMIN_MEDI",
+    "LANDAREA_MEDI",
+    "LIVINGAPARTMENTS_MEDI",
+    "LIVINGAREA_MEDI",
+    "NONLIVINGAPARTMENTS_MEDI",
+    "NONLIVINGAREA_MEDI",
+    "FONDKAPREMONT_MODE",
+    "HOUSETYPE_MODE",
+    "TOTALAREA_MODE",
+    "WALLSMATERIAL_MODE",
+    "EMERGENCYSTATE_MODE",
+    "OBS_30_CNT_SOCIAL_CIRCLE",
+    "DEF_30_CNT_SOCIAL_CIRCLE",
+    "OBS_60_CNT_SOCIAL_CIRCLE",
+    "DEF_60_CNT_SOCIAL_CIRCLE",
+    "FLAG_DOCUMENT_2",
+    "FLAG_DOCUMENT_3",
+    "FLAG_DOCUMENT_4",
+    "FLAG_DOCUMENT_5",
+    "FLAG_DOCUMENT_6",
+    "FLAG_DOCUMENT_7",
+    "FLAG_DOCUMENT_8",
+    "FLAG_DOCUMENT_9",
+    "FLAG_DOCUMENT_10",
+    "FLAG_DOCUMENT_11",
+    "FLAG_DOCUMENT_12",
+    "FLAG_DOCUMENT_13",
+    "FLAG_DOCUMENT_14",
+    "FLAG_DOCUMENT_15",
+    "FLAG_DOCUMENT_16",
+    "FLAG_DOCUMENT_17",
+    "FLAG_DOCUMENT_18",
+    "FLAG_DOCUMENT_19",
+    "FLAG_DOCUMENT_20",
+    "FLAG_DOCUMENT_21",
+    "AMT_REQ_CREDIT_BUREAU_HOUR",
+    "AMT_REQ_CREDIT_BUREAU_DAY",
+    "AMT_REQ_CREDIT_BUREAU_WEEK",
+    "AMT_REQ_CREDIT_BUREAU_MON",
+    "AMT_REQ_CREDIT_BUREAU_QRT",
+    "AMT_REQ_CREDIT_BUREAU_YEAR",
+    "DAYS_EMPLOYED_ANOM",
+    "AGE_YEARS",
+    "EMPLOYED_YEARS",
+    "REGISTRATION_YEARS",
+    "ID_PUBLISH_YEARS",
+    "LAST_PHONE_CHANGE_YEARS"
+  ],
+  "engineered_feature_names": [
+    "NAME_CONTRACT_TYPE",
+    "CODE_GENDER",
+    "FLAG_OWN_CAR",
+    "FLAG_OWN_REALTY",
+    "CNT_CHILDREN",
+    "AMT_INCOME_TOTAL",
+    "AMT_CREDIT",
+    "AMT_ANNUITY",
+    "AMT_GOODS_PRICE",
+    "NAME_TYPE_SUITE",
+    "NAME_INCOME_TYPE",
+    "NAME_EDUCATION_TYPE",
+    "NAME_FAMILY_STATUS",
+    "NAME_HOUSING_TYPE",
+    "REGION_POPULATION_RELATIVE",
+    "OWN_CAR_AGE",
+    "FLAG_MOBIL",
+    "FLAG_EMP_PHONE",
+    "FLAG_WORK_PHONE",
+    "FLAG_CONT_MOBILE",
+    "FLAG_PHONE",
+    "FLAG_EMAIL",
+    "OCCUPATION_TYPE",
+    "CNT_FAM_MEMBERS",
+    "REGION_RATING_CLIENT",
+    "REGION_RATING_CLIENT_W_CITY",
+    "WEEKDAY_APPR_PROCESS_START",
+    "HOUR_APPR_PROCESS_START",
+    "REG_REGION_NOT_LIVE_REGION",
+    "REG_REGION_NOT_WORK_REGION",
+    "LIVE_REGION_NOT_WORK_REGION",
+    "REG_CITY_NOT_LIVE_CITY",
+    "REG_CITY_NOT_WORK_CITY",
+    "LIVE_CITY_NOT_WORK_CITY",
+    "ORGANIZATION_TYPE",
+    "EXT_SOURCE_1",
+    "EXT_SOURCE_2",
+    "EXT_SOURCE_3",
+    "APARTMENTS_AVG",
+    "BASEMENTAREA_AVG",
+    "YEARS_BEGINEXPLUATATION_AVG",
+    "YEARS_BUILD_AVG",
+    "COMMONAREA_AVG",
+    "ELEVATORS_AVG",
+    "ENTRANCES_AVG",
+    "FLOORSMAX_AVG",
+    "FLOORSMIN_AVG",
+    "LANDAREA_AVG",
+    "LIVINGAPARTMENTS_AVG",
+    "LIVINGAREA_AVG",
+    "NONLIVINGAPARTMENTS_AVG",
+    "NONLIVINGAREA_AVG",
+    "APARTMENTS_MODE",
+    "BASEMENTAREA_MODE",
+    "YEARS_BEGINEXPLUATATION_MODE",
+    "YEARS_BUILD_MODE",
+    "COMMONAREA_MODE",
+    "ELEVATORS_MODE",
+    "ENTRANCES_MODE",
+    "FLOORSMAX_MODE",
+    "FLOORSMIN_MODE",
+    "LANDAREA_MODE",
+    "LIVINGAPARTMENTS_MODE",
+    "LIVINGAREA_MODE",
+    "NONLIVINGAPARTMENTS_MODE",
+    "NONLIVINGAREA_MODE",
+    "APARTMENTS_MEDI",
+    "BASEMENTAREA_MEDI",
+    "YEARS_BEGINEXPLUATATION_MEDI",
+    "YEARS_BUILD_MEDI",
+    "COMMONAREA_MEDI",
+    "ELEVATORS_MEDI",
+    "ENTRANCES_MEDI",
+    "FLOORSMAX_MEDI",
+    "FLOORSMIN_MEDI",
+    "LANDAREA_MEDI",
+    "LIVINGAPARTMENTS_MEDI",
+    "LIVINGAREA_MEDI",
+    "NONLIVINGAPARTMENTS_MEDI",
+    "NONLIVINGAREA_MEDI",
+    "FONDKAPREMONT_MODE",
+    "HOUSETYPE_MODE",
+    "TOTALAREA_MODE",
+    "WALLSMATERIAL_MODE",
+    "EMERGENCYSTATE_MODE",
+    "OBS_30_CNT_SOCIAL_CIRCLE",
+    "DEF_30_CNT_SOCIAL_CIRCLE",
+    "OBS_60_CNT_SOCIAL_CIRCLE",
+    "DEF_60_CNT_SOCIAL_CIRCLE",
+    "FLAG_DOCUMENT_2",
+    "FLAG_DOCUMENT_3",
+    "FLAG_DOCUMENT_4",
+    "FLAG_DOCUMENT_5",
+    "FLAG_DOCUMENT_6",
+    "FLAG_DOCUMENT_7",
+    "FLAG_DOCUMENT_8",
+    "FLAG_DOCUMENT_9",
+    "FLAG_DOCUMENT_10",
+    "FLAG_DOCUMENT_11",
+    "FLAG_DOCUMENT_12",
+    "FLAG_DOCUMENT_13",
+    "FLAG_DOCUMENT_14",
+    "FLAG_DOCUMENT_15",
+    "FLAG_DOCUMENT_16",
+    "FLAG_DOCUMENT_17",
+    "FLAG_DOCUMENT_18",
+    "FLAG_DOCUMENT_19",
+    "FLAG_DOCUMENT_20",
+    "FLAG_DOCUMENT_21",
+    "AMT_REQ_CREDIT_BUREAU_HOUR",
+    "AMT_REQ_CREDIT_BUREAU_DAY",
+    "AMT_REQ_CREDIT_BUREAU_WEEK",
+    "AMT_REQ_CREDIT_BUREAU_MON",
+    "AMT_REQ_CREDIT_BUREAU_QRT",
+    "AMT_REQ_CREDIT_BUREAU_YEAR",
+    "DAYS_EMPLOYED_ANOM",
+    "AGE_YEARS",
+    "EMPLOYED_YEARS",
+    "REGISTRATION_YEARS",
+    "ID_PUBLISH_YEARS",
+    "LAST_PHONE_CHANGE_YEARS",
+    "CREDIT_TO_INCOME_RATIO",
+    "ANNUITY_TO_INCOME_RATIO",
+    "CREDIT_TO_GOODS_RATIO",
+    "CREDIT_TERM",
+    "EMPLOYED_TO_AGE_RATIO",
+    "INCOME_PER_FAMILY_MEMBER",
+    "EXT_SOURCE_MEAN",
+    "EXT_SOURCE_STD",
+    "EXT_SOURCE_MISSING_COUNT"
+  ],
+  "numeric_columns": [
+    "CNT_CHILDREN",
+    "AMT_INCOME_TOTAL",
+    "AMT_CREDIT",
+    "AMT_ANNUITY",
+    "AMT_GOODS_PRICE",
+    "REGION_POPULATION_RELATIVE",
+    "OWN_CAR_AGE",
+    "FLAG_MOBIL",
+    "FLAG_EMP_PHONE",
+    "FLAG_WORK_PHONE",
+    "FLAG_CONT_MOBILE",
+    "FLAG_PHONE",
+    "FLAG_EMAIL",
+    "CNT_FAM_MEMBERS",
+    "REGION_RATING_CLIENT",
+    "REGION_RATING_CLIENT_W_CITY",
+    "HOUR_APPR_PROCESS_START",
+    "REG_REGION_NOT_LIVE_REGION",
+    "REG_REGION_NOT_WORK_REGION",
+    "LIVE_REGION_NOT_WORK_REGION",
+    "REG_CITY_NOT_LIVE_CITY",
+    "REG_CITY_NOT_WORK_CITY",
+    "LIVE_CITY_NOT_WORK_CITY",
+    "EXT_SOURCE_1",
+    "EXT_SOURCE_2",
+    "EXT_SOURCE_3",
+    "APARTMENTS_AVG",
+    "BASEMENTAREA_AVG",
+    "YEARS_BEGINEXPLUATATION_AVG",
+    "YEARS_BUILD_AVG",
+    "COMMONAREA_AVG",
+    "ELEVATORS_AVG",
+    "ENTRANCES_AVG",
+    "FLOORSMAX_AVG",
+    "FLOORSMIN_AVG",
+    "LANDAREA_AVG",
+    "LIVINGAPARTMENTS_AVG",
+    "LIVINGAREA_AVG",
+    "NONLIVINGAPARTMENTS_AVG",
+    "NONLIVINGAREA_AVG",
+    "APARTMENTS_MODE",
+    "BASEMENTAREA_MODE",
+    "YEARS_BEGINEXPLUATATION_MODE",
+    "YEARS_BUILD_MODE",
+    "COMMONAREA_MODE",
+    "ELEVATORS_MODE",
+    "ENTRANCES_MODE",
+    "FLOORSMAX_MODE",
+    "FLOORSMIN_MODE",
+    "LANDAREA_MODE",
+    "LIVINGAPARTMENTS_MODE",
+    "LIVINGAREA_MODE",
+    "NONLIVINGAPARTMENTS_MODE",
+    "NONLIVINGAREA_MODE",
+    "APARTMENTS_MEDI",
+    "BASEMENTAREA_MEDI",
+    "YEARS_BEGINEXPLUATATION_MEDI",
+    "YEARS_BUILD_MEDI",
+    "COMMONAREA_MEDI",
+    "ELEVATORS_MEDI",
+    "ENTRANCES_MEDI",
+    "FLOORSMAX_MEDI",
+    "FLOORSMIN_MEDI",
+    "LANDAREA_MEDI",
+    "LIVINGAPARTMENTS_MEDI",
+    "LIVINGAREA_MEDI",
+    "NONLIVINGAPARTMENTS_MEDI",
+    "NONLIVINGAREA_MEDI",
+    "TOTALAREA_MODE",
+    "OBS_30_CNT_SOCIAL_CIRCLE",
+    "DEF_30_CNT_SOCIAL_CIRCLE",
+    "OBS_60_CNT_SOCIAL_CIRCLE",
+    "DEF_60_CNT_SOCIAL_CIRCLE",
+    "FLAG_DOCUMENT_2",
+    "FLAG_DOCUMENT_3",
+    "FLAG_DOCUMENT_4",
+    "FLAG_DOCUMENT_5",
+    "FLAG_DOCUMENT_6",
+    "FLAG_DOCUMENT_7",
+    "FLAG_DOCUMENT_8",
+    "FLAG_DOCUMENT_9",
+    "FLAG_DOCUMENT_10",
+    "FLAG_DOCUMENT_11",
+    "FLAG_DOCUMENT_12",
+    "FLAG_DOCUMENT_13",
+    "FLAG_DOCUMENT_14",
+    "FLAG_DOCUMENT_15",
+    "FLAG_DOCUMENT_16",
+    "FLAG_DOCUMENT_17",
+    "FLAG_DOCUMENT_18",
+    "FLAG_DOCUMENT_19",
+    "FLAG_DOCUMENT_20",
+    "FLAG_DOCUMENT_21",
+    "AMT_REQ_CREDIT_BUREAU_HOUR",
+    "AMT_REQ_CREDIT_BUREAU_DAY",
+    "AMT_REQ_CREDIT_BUREAU_WEEK",
+    "AMT_REQ_CREDIT_BUREAU_MON",
+    "AMT_REQ_CREDIT_BUREAU_QRT",
+    "AMT_REQ_CREDIT_BUREAU_YEAR",
+    "DAYS_EMPLOYED_ANOM",
+    "AGE_YEARS",
+    "EMPLOYED_YEARS",
+    "REGISTRATION_YEARS",
+    "ID_PUBLISH_YEARS",
+    "LAST_PHONE_CHANGE_YEARS",
+    "CREDIT_TO_INCOME_RATIO",
+    "ANNUITY_TO_INCOME_RATIO",
+    "CREDIT_TO_GOODS_RATIO",
+    "CREDIT_TERM",
+    "EMPLOYED_TO_AGE_RATIO",
+    "INCOME_PER_FAMILY_MEMBER",
+    "EXT_SOURCE_MEAN",
+    "EXT_SOURCE_STD",
+    "EXT_SOURCE_MISSING_COUNT"
+  ],
+  "categorical_columns": [
+    "NAME_CONTRACT_TYPE",
+    "CODE_GENDER",
+    "FLAG_OWN_CAR",
+    "FLAG_OWN_REALTY",
+    "NAME_TYPE_SUITE",
+    "NAME_INCOME_TYPE",
+    "NAME_EDUCATION_TYPE",
+    "NAME_FAMILY_STATUS",
+    "NAME_HOUSING_TYPE",
+    "OCCUPATION_TYPE",
+    "WEEKDAY_APPR_PROCESS_START",
+    "ORGANIZATION_TYPE",
+    "FONDKAPREMONT_MODE",
+    "HOUSETYPE_MODE",
+    "WALLSMATERIAL_MODE",
+    "EMERGENCYSTATE_MODE"
+  ],
+  "numeric_train_bounds": {
+    "CNT_CHILDREN": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 19.0
+    },
+    "AMT_INCOME_TOTAL": {
+      "min": 25650.0,
+      "median": 147600.0,
+      "max": 117000000.0
+    },
+    "AMT_CREDIT": {
+      "min": 45000.0,
+      "median": 514777.5,
+      "max": 4050000.0
+    },
+    "AMT_ANNUITY": {
+      "min": 1615.5,
+      "median": 24903.0,
+      "max": 258025.5
+    },
+    "AMT_GOODS_PRICE": {
+      "min": 40500.0,
+      "median": 450000.0,
+      "max": 4050000.0
+    },
+    "REGION_POPULATION_RELATIVE": {
+      "min": 0.00029,
+      "median": 0.01885,
+      "max": 0.072508
+    },
+    "OWN_CAR_AGE": {
+      "min": 0.0,
+      "median": 9.0,
+      "max": 91.0
+    },
+    "FLAG_MOBIL": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "FLAG_EMP_PHONE": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "FLAG_WORK_PHONE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_CONT_MOBILE": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "FLAG_PHONE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_EMAIL": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "CNT_FAM_MEMBERS": {
+      "min": 1.0,
+      "median": 2.0,
+      "max": 20.0
+    },
+    "REGION_RATING_CLIENT": {
+      "min": 1.0,
+      "median": 2.0,
+      "max": 3.0
+    },
+    "REGION_RATING_CLIENT_W_CITY": {
+      "min": 1.0,
+      "median": 2.0,
+      "max": 3.0
+    },
+    "HOUR_APPR_PROCESS_START": {
+      "min": 0.0,
+      "median": 12.0,
+      "max": 23.0
+    },
+    "REG_REGION_NOT_LIVE_REGION": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "REG_REGION_NOT_WORK_REGION": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "LIVE_REGION_NOT_WORK_REGION": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "REG_CITY_NOT_LIVE_CITY": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "REG_CITY_NOT_WORK_CITY": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "LIVE_CITY_NOT_WORK_CITY": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "EXT_SOURCE_1": {
+      "min": 0.0145681324124455,
+      "median": 0.5054455334342673,
+      "max": 0.9516239622079844
+    },
+    "EXT_SOURCE_2": {
+      "min": 8.173616518884397e-08,
+      "median": 0.5659130796679341,
+      "max": 0.8549996664047012
+    },
+    "EXT_SOURCE_3": {
+      "min": 0.0005272652387098,
+      "median": 0.5352762504724826,
+      "max": 0.8960095494948396
+    },
+    "APARTMENTS_AVG": {
+      "min": 0.0,
+      "median": 0.0876,
+      "max": 1.0
+    },
+    "BASEMENTAREA_AVG": {
+      "min": 0.0,
+      "median": 0.0764,
+      "max": 1.0
+    },
+    "YEARS_BEGINEXPLUATATION_AVG": {
+      "min": 0.0,
+      "median": 0.9816,
+      "max": 1.0
+    },
+    "YEARS_BUILD_AVG": {
+      "min": 0.0,
+      "median": 0.7552,
+      "max": 1.0
+    },
+    "COMMONAREA_AVG": {
+      "min": 0.0,
+      "median": 0.0211,
+      "max": 1.0
+    },
+    "ELEVATORS_AVG": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "ENTRANCES_AVG": {
+      "min": 0.0,
+      "median": 0.1379,
+      "max": 1.0
+    },
+    "FLOORSMAX_AVG": {
+      "min": 0.0,
+      "median": 0.1667,
+      "max": 1.0
+    },
+    "FLOORSMIN_AVG": {
+      "min": 0.0,
+      "median": 0.2083,
+      "max": 1.0
+    },
+    "LANDAREA_AVG": {
+      "min": 0.0,
+      "median": 0.0482,
+      "max": 1.0
+    },
+    "LIVINGAPARTMENTS_AVG": {
+      "min": 0.0,
+      "median": 0.0756,
+      "max": 1.0
+    },
+    "LIVINGAREA_AVG": {
+      "min": 0.0,
+      "median": 0.0744,
+      "max": 1.0
+    },
+    "NONLIVINGAPARTMENTS_AVG": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "NONLIVINGAREA_AVG": {
+      "min": 0.0,
+      "median": 0.0036,
+      "max": 1.0
+    },
+    "APARTMENTS_MODE": {
+      "min": 0.0,
+      "median": 0.084,
+      "max": 1.0
+    },
+    "BASEMENTAREA_MODE": {
+      "min": 0.0,
+      "median": 0.0746,
+      "max": 1.0
+    },
+    "YEARS_BEGINEXPLUATATION_MODE": {
+      "min": 0.0,
+      "median": 0.9816,
+      "max": 1.0
+    },
+    "YEARS_BUILD_MODE": {
+      "min": 0.0,
+      "median": 0.7648,
+      "max": 1.0
+    },
+    "COMMONAREA_MODE": {
+      "min": 0.0,
+      "median": 0.0191,
+      "max": 1.0
+    },
+    "ELEVATORS_MODE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "ENTRANCES_MODE": {
+      "min": 0.0,
+      "median": 0.1379,
+      "max": 1.0
+    },
+    "FLOORSMAX_MODE": {
+      "min": 0.0,
+      "median": 0.1667,
+      "max": 1.0
+    },
+    "FLOORSMIN_MODE": {
+      "min": 0.0,
+      "median": 0.2083,
+      "max": 1.0
+    },
+    "LANDAREA_MODE": {
+      "min": 0.0,
+      "median": 0.0459,
+      "max": 1.0
+    },
+    "LIVINGAPARTMENTS_MODE": {
+      "min": 0.0,
+      "median": 0.0771,
+      "max": 1.0
+    },
+    "LIVINGAREA_MODE": {
+      "min": 0.0,
+      "median": 0.0731,
+      "max": 1.0
+    },
+    "NONLIVINGAPARTMENTS_MODE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "NONLIVINGAREA_MODE": {
+      "min": 0.0,
+      "median": 0.0011,
+      "max": 1.0
+    },
+    "APARTMENTS_MEDI": {
+      "min": 0.0,
+      "median": 0.0874,
+      "max": 1.0
+    },
+    "BASEMENTAREA_MEDI": {
+      "min": 0.0,
+      "median": 0.0759,
+      "max": 1.0
+    },
+    "YEARS_BEGINEXPLUATATION_MEDI": {
+      "min": 0.0,
+      "median": 0.9816,
+      "max": 1.0
+    },
+    "YEARS_BUILD_MEDI": {
+      "min": 0.0,
+      "median": 0.7585,
+      "max": 1.0
+    },
+    "COMMONAREA_MEDI": {
+      "min": 0.0,
+      "median": 0.0209,
+      "max": 1.0
+    },
+    "ELEVATORS_MEDI": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "ENTRANCES_MEDI": {
+      "min": 0.0,
+      "median": 0.1379,
+      "max": 1.0
+    },
+    "FLOORSMAX_MEDI": {
+      "min": 0.0,
+      "median": 0.1667,
+      "max": 1.0
+    },
+    "FLOORSMIN_MEDI": {
+      "min": 0.0,
+      "median": 0.2083,
+      "max": 1.0
+    },
+    "LANDAREA_MEDI": {
+      "min": 0.0,
+      "median": 0.0487,
+      "max": 1.0
+    },
+    "LIVINGAPARTMENTS_MEDI": {
+      "min": 0.0,
+      "median": 0.0761,
+      "max": 1.0
+    },
+    "LIVINGAREA_MEDI": {
+      "min": 0.0,
+      "median": 0.0748,
+      "max": 1.0
+    },
+    "NONLIVINGAPARTMENTS_MEDI": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "NONLIVINGAREA_MEDI": {
+      "min": 0.0,
+      "median": 0.0031,
+      "max": 1.0
+    },
+    "TOTALAREA_MODE": {
+      "min": 0.0,
+      "median": 0.0688,
+      "max": 1.0
+    },
+    "OBS_30_CNT_SOCIAL_CIRCLE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 348.0
+    },
+    "DEF_30_CNT_SOCIAL_CIRCLE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 34.0
+    },
+    "OBS_60_CNT_SOCIAL_CIRCLE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 344.0
+    },
+    "DEF_60_CNT_SOCIAL_CIRCLE": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 24.0
+    },
+    "FLAG_DOCUMENT_2": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_3": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_4": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_5": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_6": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_7": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_8": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_9": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_10": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_11": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_12": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_13": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_14": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_15": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_16": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_17": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_18": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_19": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_20": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "FLAG_DOCUMENT_21": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "AMT_REQ_CREDIT_BUREAU_HOUR": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 4.0
+    },
+    "AMT_REQ_CREDIT_BUREAU_DAY": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 9.0
+    },
+    "AMT_REQ_CREDIT_BUREAU_WEEK": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 8.0
+    },
+    "AMT_REQ_CREDIT_BUREAU_MON": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 27.0
+    },
+    "AMT_REQ_CREDIT_BUREAU_QRT": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 19.0
+    },
+    "AMT_REQ_CREDIT_BUREAU_YEAR": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 25.0
+    },
+    "DAYS_EMPLOYED_ANOM": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 1.0
+    },
+    "AGE_YEARS": {
+      "min": 20.5,
+      "median": 43.1,
+      "max": 69.07
+    },
+    "EMPLOYED_YEARS": {
+      "min": 0.0,
+      "median": 4.51,
+      "max": 49.04
+    },
+    "REGISTRATION_YEARS": {
+      "min": -0.0,
+      "median": 12.33,
+      "max": 67.55
+    },
+    "ID_PUBLISH_YEARS": {
+      "min": 0.0,
+      "median": 8.91,
+      "max": 19.7
+    },
+    "LAST_PHONE_CHANGE_YEARS": {
+      "min": -0.0,
+      "median": 2.07,
+      "max": 11.75
+    },
+    "CREDIT_TO_INCOME_RATIO": {
+      "min": 0.004807615384615343,
+      "median": 3.268947619018215,
+      "max": 49.22719999890606
+    },
+    "ANNUITY_TO_INCOME_RATIO": {
+      "min": 0.00022388461538461348,
+      "median": 0.1628333333323533,
+      "max": 1.5705999999650977
+    },
+    "CREDIT_TO_GOODS_RATIO": {
+      "min": 0.14999999999983332,
+      "median": 1.1187999999983425,
+      "max": 5.999999999866667
+    },
+    "CREDIT_TERM": {
+      "min": 0.02207258064512173,
+      "median": 0.04999999999972222,
+      "max": 0.1244295759775947
+    },
+    "EMPLOYED_TO_AGE_RATIO": {
+      "min": 0.0,
+      "median": 0.11875391765097391,
+      "max": 0.7287858414506487
+    },
+    "INCOME_PER_FAMILY_MEMBER": {
+      "min": 3374.999789062513,
+      "median": 74999.97500000833,
+      "max": 38999987.00000433
+    },
+    "EXT_SOURCE_MEAN": {
+      "min": 1.1470169704839305e-05,
+      "median": 0.5242410153205751,
+      "max": 0.878903368632926
+    },
+    "EXT_SOURCE_STD": {
+      "min": 3.5384586958552117e-07,
+      "median": 0.13597490549827032,
+      "max": 0.65194394904561
+    },
+    "EXT_SOURCE_MISSING_COUNT": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 3.0
+    }
+  },
+  "categorical_train_values": {
+    "NAME_CONTRACT_TYPE": [
+      "Cash loans",
+      "Revolving loans"
+    ],
+    "CODE_GENDER": [
+      "F",
+      "M"
+    ],
+    "FLAG_OWN_CAR": [
+      "N",
+      "Y"
+    ],
+    "FLAG_OWN_REALTY": [
+      "N",
+      "Y"
+    ],
+    "NAME_TYPE_SUITE": [
+      "Children",
+      "Family",
+      "Group of people",
+      "Other_A",
+      "Other_B",
+      "Spouse, partner",
+      "Unaccompanied"
+    ],
+    "NAME_INCOME_TYPE": [
+      "Businessman",
+      "Commercial associate",
+      "Maternity leave",
+      "Pensioner",
+      "State servant",
+      "Student",
+      "Unemployed",
+      "Working"
+    ],
+    "NAME_EDUCATION_TYPE": [
+      "Academic degree",
+      "Higher education",
+      "Incomplete higher",
+      "Lower secondary",
+      "Secondary / secondary special"
+    ],
+    "NAME_FAMILY_STATUS": [
+      "Civil marriage",
+      "Married",
+      "Separated",
+      "Single / not married",
+      "Widow"
+    ],
+    "NAME_HOUSING_TYPE": [
+      "Co-op apartment",
+      "House / apartment",
+      "Municipal apartment",
+      "Office apartment",
+      "Rented apartment",
+      "With parents"
+    ],
+    "OCCUPATION_TYPE": [
+      "Accountants",
+      "Cleaning staff",
+      "Cooking staff",
+      "Core staff",
+      "Drivers",
+      "HR staff",
+      "High skill tech staff",
+      "IT staff",
+      "Laborers",
+      "Low-skill Laborers",
+      "Managers",
+      "Medicine staff",
+      "Private service staff",
+      "Realty agents",
+      "Sales staff",
+      "Secretaries",
+      "Security staff",
+      "Waiters/barmen staff"
+    ],
+    "WEEKDAY_APPR_PROCESS_START": [
+      "FRIDAY",
+      "MONDAY",
+      "SATURDAY",
+      "SUNDAY",
+      "THURSDAY",
+      "TUESDAY",
+      "WEDNESDAY"
+    ],
+    "ORGANIZATION_TYPE": [
+      "Advertising",
+      "Agriculture",
+      "Bank",
+      "Business Entity Type 1",
+      "Business Entity Type 2",
+      "Business Entity Type 3",
+      "Cleaning",
+      "Construction",
+      "Culture",
+      "Electricity",
+      "Emergency",
+      "Government",
+      "Hotel",
+      "Housing",
+      "Industry: type 1",
+      "Industry: type 10",
+      "Industry: type 11",
+      "Industry: type 12",
+      "Industry: type 13",
+      "Industry: type 2",
+      "Industry: type 3",
+      "Industry: type 4",
+      "Industry: type 5",
+      "Industry: type 6",
+      "Industry: type 7",
+      "Industry: type 8",
+      "Industry: type 9",
+      "Insurance",
+      "Kindergarten",
+      "Legal Services",
+      "Medicine",
+      "Military",
+      "Mobile",
+      "Other",
+      "Police",
+      "Postal",
+      "Realtor",
+      "Religion",
+      "Restaurant",
+      "School",
+      "Security",
+      "Security Ministries",
+      "Self-employed",
+      "Services",
+      "Telecom",
+      "Trade: type 1",
+      "Trade: type 2",
+      "Trade: type 3",
+      "Trade: type 4",
+      "Trade: type 5",
+      "Trade: type 6",
+      "Trade: type 7",
+      "Transport: type 1",
+      "Transport: type 2",
+      "Transport: type 3",
+      "Transport: type 4",
+      "University",
+      "XNA"
+    ],
+    "FONDKAPREMONT_MODE": [
+      "not specified",
+      "org spec account",
+      "reg oper account",
+      "reg oper spec account"
+    ],
+    "HOUSETYPE_MODE": [
+      "block of flats",
+      "specific housing",
+      "terraced house"
+    ],
+    "WALLSMATERIAL_MODE": [
+      "Block",
+      "Mixed",
+      "Monolithic",
+      "Others",
+      "Panel",
+      "Stone, brick",
+      "Wooden"
+    ],
+    "EMERGENCYSTATE_MODE": [
+      "No",
+      "Yes"
+    ]
+  }
+}
